@@ -1,0 +1,17 @@
+122332;Juan;Lopez;jlopez@fi.uba.ar;8 
+100998;Pedro;Valdéz;pvaldez@fi.uba.ar;5 
+89032;Carla;Simone;csimone@fi.uba.ar;7 
+77542;Franco;Lomba;flomba@fi.uba.ar;10 
+100223;Juana;Pola;jpola@fi.uba.ar;4 
+122435;Lucia;Fernandez;lfernandez@fi.uba.ar;9
+236448;Jose;María;jmaria@fi.uba.ar;6
+164299;Ernesto;Gutierrez;lfernandez@fi.uba.ar;9
+489716;Juan;Carlos;lfernandez@fi.uba.ar;5
+546713;Pepe;Pepas;lfernandez@fi.uba.ar;1
+346086;Roberto;Carmona;lfernandez@fi.uba.ar;2
+668091;Horacio;Rueda;lfernandez@fi.uba.ar;6
+589004;Felicitas;Lopez;lfernandez@fi.uba.ar;7
+109864;Francisco;Poma;lfernandez@fi.uba.ar;8
+128097;Manuel;Venturi;lfernandez@fi.uba.ar;9
+100976;Sofía;Rodriguez;lfernandez@fi.uba.ar;3
+
